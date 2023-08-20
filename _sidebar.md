@@ -2,13 +2,17 @@
 
 - [Installation Guide](installation.md)
 
+- Functionality
+  - [Separating Statements](separating_statements) 
+
 - **Commands**
-  - [PRINT](print.md)
-  - [LET](let.md)
-  - [INPUT](input.md)
-  - [IF-THEN](if_then.md)
-  - [GOTO](goto.md)
-  - [GOSUB-NEXT](gosub_next.md)
-  - [FOR-NEXT](for_next.md)
-  
-  
+  - [PRINT](print)
+  - [LET](let)
+  - [INPUT](input)
+  - [IF-THEN](if_then)
+  - [GOTO](goto)
+  - [GOSUB-RETURN](gosub_return)
+  - [FOR-NEXT](for_next)
+  - [DIM](dim) 
+  - [DATA READ RESTORE](data_read_restore) 
+  - [PEEK POKE](peek_poke)

@@ -22,13 +22,16 @@ To get started with BasicInterpreter, follow the [Installation Guide](installati
 
 ## Command Reference
 
-- [PRINT](print.md): Explanation of the PRINT command.
-- [LET](let.md): Explanation of the LET command.
-- [INPUT](input.md): Explanation of the INPUT command.
-- [IF-THEN](if_then.md): Explanation of the IF-THEN command.
-- [GOTO](goto.md): Explanation of the GOTO command.
-- [GOSUB-NEXT](gosub_next.md): Explanation of the GOSUB-NEXT command.
-- [FOR-NEXT](for_next.md): Explanation of the FOR-NEXT command.
+- [PRINT](print): Explanation of the PRINT command.
+- [LET](let): Explanation of the LET command.
+- [INPUT](input): Explanation of the INPUT command.
+- [IF-THEN](if_then): Explanation of the IF-THEN command.
+- [GOTO](goto): Explanation of the GOTO command.
+- [GOSUB-NEXT](gosub_next): Explanation of the GOSUB-NEXT command.
+- [FOR-NEXT](for_next): Explanation of the FOR-NEXT command.
+- [DIM](dim): Explanation of the DIM command. (Not Implemented Yet)
+- [DATA READ RESTORE](data_read_restore): Explanation of the DATA READ RESTORE command. (Not Implemented Yet)
+- [PEEK POKE](peek_poke): Explanation of the PEEK POKE command. (Not Implemented Yet)
 
 ## Contributing
 
